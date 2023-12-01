@@ -1,4 +1,4 @@
-This module contains functions independent of any overarching class or specific workflow, which serve to assist the user in utilizing the core functions. [**supportfunctions.py**](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/main/coastalimagelib/supportfunctions.py) contains supporting functions to format intrinsic files, convert extrinsic coordinates to and from geographical and local coordinate systems, calculate extrinsic values, and other steps necessary to utilize the core functions of the CoastalImageLib library. Additionally, **supportfunctions.py** contains functions that interface with Argus technology, including functions to create Argus compatible filenames from UTC timestamps, and convert raw Argus files into delivery files collected from the Argus tower Argus or other mini- Argus systems. Converting raw Argus data utilizes functions contained in argusIO.py.
+This module contains functions independent of any overarching class or specific workflow, which serve to assist the user in utilizing the core functions. [**supportfunctions.py**](https://github.com/mailemccann/coastalimagelib/blob/main/coastalimagelib/supportfunctions.py) contains supporting functions to format intrinsic files, convert extrinsic coordinates to and from geographical and local coordinate systems, calculate extrinsic values, and other steps necessary to utilize the core functions of the CoastalImageLib library. Additionally, **supportfunctions.py** contains functions that interface with Argus technology, including functions to create Argus compatible filenames from UTC timestamps, and convert raw Argus files into delivery files collected from the Argus tower Argus or other mini- Argus systems. Converting raw Argus data utilizes functions contained in argusIO.py.
 
 # Function definitions and examples
 Functions are grouped by usage--transform functions, intrinsic function for loading and formatting, misc. functions--and listed in alphabetical order.
@@ -6,7 +6,7 @@ Functions are grouped by usage--transform functions, intrinsic function for load
 ## Transform functions
 ### **`localTransformPoints`**
 **localTransformPoints(origin, x_in, y_in, flag)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/supportfunctions.py#L51)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/supportfunctions.py#L59)
 
     Transforms points either in geographical coordinates to local,
     or in local to geographical.
@@ -48,7 +48,7 @@ Example:
 ## Intrinsic functions: loading and formatting
 ### **`initFullFileName`**
 **initFullFileName(infile, label, type="avi", return_all=False)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/supportfunctions.py#L227)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/supportfunctions.py#L475)
 
     Function for conveniently creating an outfile name consistent with any
     naming convention, given an infile name that contains the naming style
@@ -72,7 +72,7 @@ Example:
 
 ### **`loadJson`**
 **loadJson(jsonfile)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/supportfunctions.py#L207)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/supportfunctions.py#L215)
 
     Reads a .json file into a python dictionary.
 
@@ -91,7 +91,7 @@ Example:
 
 ### **`loadMatCIRN`**
 **loadMatCIRN(files, tag="CIRN")**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/supportfunctions.py#L108)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/supportfunctions.py#L116)
 
     Requires scipy.io package
 
@@ -117,7 +117,7 @@ Example:
 
 ### **`loadYamlDLT`**
 **loadYamlDLT(file, cams)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/supportfunctions.py#L169)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/supportfunctions.py#L177)
 
     Requires yaml package
 
@@ -148,7 +148,7 @@ Example:
 
 ### **`avgColor`**
 **avgColor(img)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/supportfunctions.py#L290)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/supportfunctions.py#L538)
 
     Calculate the average pixel intensity of an image
 
@@ -165,7 +165,7 @@ Example:
 
 ### **`estSharpness`**
 **estSharpness(img)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/supportfunctions.py#L268)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/supportfunctions.py#L516)
 
     Estimate image sharpness and contrast
 
