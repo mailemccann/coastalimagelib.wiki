@@ -1,8 +1,8 @@
-A **CameraData()** Python object is created for each calibrated camera being utilized. Each instance of this class requires all camera intrinsic and extrinsic values unique to that device. For cameras that have not yet been calibrated and the intrinsic values are not known, the user is directed to the [CalTech Camera Calibration library](https://data.caltech.edu/records/jx9cx-fdh55) , or other relevant calibration libraries such as the calibration functions contained in OpenCV. Intrinsic values are accepted in the CIRN convention or in the direct linear transform coefficient notation. See the [CoastalImageLib User Manual](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/main/UserManual.pdf) for detailed information on calibration and intrinsic value formatting. The user can also optionally specify the coordinate system being utilized, with the further option of providing the local origin for a coordinate transform.
+A **CameraData()** Python object is created for each calibrated camera being utilized. Each instance of this class requires all camera intrinsic and extrinsic values unique to that device. For cameras that have not yet been calibrated and the intrinsic values are not known, the user is directed to the [CalTech Camera Calibration library](https://data.caltech.edu/records/jx9cx-fdh55) , or other relevant calibration libraries such as the calibration functions contained in OpenCV. Intrinsic values are accepted in the CIRN convention or in the direct linear transform coefficient notation. See the [CoastalImageLib User Manual](https://github.com/mailemccann/coastalimagelib/blob/main/UserManual.pdf) for detailed information on calibration and intrinsic value formatting. The user can also optionally specify the coordinate system being utilized, with the further option of providing the local origin for a coordinate transform.
 
 # class definition
 
-**`CameraData(intrinsics, extrinsics, origin="None", coords="local", mType="CIRN", nc=1`** [source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/corefunctions.py#L682)
+**`CameraData(intrinsics, extrinsics, origin="None", coords="local", mType="CIRN", nc=1`** [source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L681)
 
 
     Object that contains camera matrices in homogenous coordinates from camera
@@ -54,13 +54,13 @@ Example
 Methods are listed in alphabetical order.
 ### **`assignCoeffs`**
 **assingCoeffs()**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/corefunctions.py#L854)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L853)
 
     Assign Coefficients to Intrinsic Matrix. Called within class __init__ method.
 
 ### **`addUV`**
 **addUV(grid)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/corefunctions.py#L869)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L868)
 
         This function precalculates the distorted UV coordinates (UVd)  that
         correspond to a set of world xyz points for the camera matrix contained
@@ -101,7 +101,7 @@ Example:
 
 ### **`getMatrices`**
 **getMatrices()**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/36e09b291b6e4e0c53e22648ef115fe01cce7d43/src/coastalimagelib/corefunctions.py#L756)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L755)
 
     Part of initializer for mType = 'CIRN'. Called in class __init__ method
 
@@ -116,7 +116,7 @@ Example:
 
 ### **`localTransformExtrinsics`**
 **localTransformExtrinsics()**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L817)
+[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L816)
 
     Transforms extrinsics in local coordinates to geo, or extrinsics
     in geo coordinates to local.
