@@ -1,0 +1,1 @@
+Note: If utilizing CoastalImageLib, please cite our [SoftwareX publication.](https://www.sciencedirect.com/science/article/pii/S2352711022001339)
