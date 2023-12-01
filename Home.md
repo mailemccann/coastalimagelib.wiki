@@ -4,7 +4,7 @@ This Wiki is intended to serve as a reference for those interested in using the 
 
 This package was developed and tested on data collected from the Argus Tower, a 43 m tall observation structure in Duck, North Carolina at the US Army Corps of Engineers Field Research Facility that holds six stationary cameras which collect twice- hourly image products of the dry beach and surf zone. Thus, CoastalImageLib also contains functions designed to interface with the file storage and collection system implemented at the Argus Tower. 
 
-For an illustrative example of how to use coastalimagelib, see [this Jupyter Notebook](https://github.com/mailemccann/coastalimagelib/blob/main/coastalimagelib/CoastalImageLib_Illustrative_Example.ipynb).
+For an illustrative example of how to use coastalimagelib, see [this Jupyter Notebook](https://github.com/mailemccann/coastalimagelib/blob/dev/src/coastalimagelib/CoastalImageLib_Illustrative_Example.ipynb).
 
 Jump to the different pages in this wiki:
 * [Software Architecture](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/wiki/Software-Architecture)
