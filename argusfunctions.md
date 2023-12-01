@@ -1,4 +1,4 @@
-[argusfunctions.py](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/dev/src/coastalimagelib/argusfunctions.py) has an Argus specific class and class methods to work with *.raw Argus sensor data
+[argusfunctions.py](https://github.com/mailemccann/coastalimagelib/blob/dev/src/coastalimagelib/argusfunctions.py) has an Argus specific class and class methods to work with *.raw Argus sensor data
 
 DeBayering workflow:
 1. Initialize cameraIO object
@@ -11,7 +11,7 @@ DeBayering workflow:
 
 # cameraIO class definition
 ### **`cameraIO`**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusIO_v2.py#L17)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L17)
 
     Class containing camera data and functions
 
@@ -26,7 +26,7 @@ Methods are listed in alphabetical order.
 
 ### **`deBayer`**
 **deBayer(self, rgb = False, parallel = False)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusIO_v2.py#L127)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L127)
 
     deBayers a raw frame utilizing the package opencv
         
@@ -36,7 +36,7 @@ Methods are listed in alphabetical order.
 
 ### **`readAIIIrawFullFrame`**
 **readAIIIrawFullFrame**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusIO_v2.py#L68)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L68)
 
     This function reads AIII raw files and populates the self.raw object
     by reading the *.raw file frame by frame and adding each to the multi-
@@ -48,14 +48,14 @@ Methods are listed in alphabetical order.
 
 ### **`readHeaderLines`**
 **readHeaderLines**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusIO_v2.py#L40)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L40)
 
     Reads the header lines of a .raw file to obtain metadata to
     feed into deBayering function
 
 ### **`readRaw`**
 **readRaw**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusIO_v2.py#L28)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L28)
 
     This function is utilized for opening *.raw Argus files prior to a debayering task,
     and adds the
@@ -76,7 +76,7 @@ Functions are listed in alphabetical order
 
 ### **`deBayerArgus`**
 **deBayerArgus(cams, rawPaths, frame=0, numFrames=0)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L189)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L189)
 
     This function converts frames at one timestamp for multiple cameras
     stored in .raw files to matrices formatted for use in this toolbox
@@ -99,7 +99,7 @@ Example:
 
 ### **`getThreddsTideTp`**
 **getThreddsTideTp(t)**
-[source](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L249)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/argusfunctions.py#L249)
 
     Get peak period and water level from the FRF thredds server
 
