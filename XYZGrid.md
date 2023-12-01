@@ -2,7 +2,7 @@ The XYZGrid() Python object holds the real world target grid on which rectificat
 
 ### class definition
 
-**`XYZGrid(xlims, ylims, dx=1, dy=1, z=0)`**     [Source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L618)
+**`XYZGrid(xlims, ylims, dx=1, dy=1, z=0)`**     [Source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L619)
 
      Real world XYZ Grid onto which images will be rectified.
      Limits should be given in local coordinates and have the
