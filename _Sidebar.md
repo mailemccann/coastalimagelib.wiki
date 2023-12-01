@@ -1,13 +1,13 @@
 CoastalImageLib
 
-[Wiki Home](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/wiki)
+[Wiki Home](https://github.com/mailemccann/coastalimagelib/wiki)
 
-[Software Architecture](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/wiki/Software-Architecture)
->[Core functions](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/wiki/Core-Functions)
->>[XYZGrid](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/wiki/XYZGrid)
+[Software Architecture](https://github.com/mailemccann/coastalimagelib/wiki/Software-Architecture)
+>[Core functions](https://github.com/mailemccann/coastalimagelib/wiki/Core-Functions)
+>>[XYZGrid](https://github.com/mailemccann/coastalimagelib/wiki/XYZGrid)
 
->>[CameraData](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/wiki/CameraData)
+>>[CameraData](https://github.com/mailemccann/coastalimagelib/wiki/CameraData)
 
->[Support functions](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/wiki/Support-Functions)
+>[Support functions](https://github.com/mailemccann/coastalimagelib/wiki/Support-Functions)
 
->[argusfunctions](https://github.com/Coastal-Imaging-Research-Network/coastalimagelib/wiki/argusfunctions)
+>[argusfunctions](https://github.com/mailemccann/coastalimagelib/wiki/argusfunctions)
