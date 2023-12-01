@@ -1,4 +1,4 @@
-The module [**corefunctions.py**](https://github.com/mailemccann/coastalimagelib/blob/main/coastalimagelib/corefunctions.py) contains a series of functions that implement fundamental photogrammetry calculations to georectify oblique imagery onto a user-defined real world XYZ grid and merge multiple camera views, for both grayscale and color images. Additionally, this module contains functions to generate statistical image products for a given set of images and corresponding camera extrinsic and intrinsic values, as well as functions to generate pixel instruments for use in bathymetric inversion, surface current, or run-up calculations. 
+The module [**corefunctions.py**](https://github.com/mailemccann/coastalimagelib/blob/dev/src/coastalimagelib/corefunctions.py) contains a series of functions that implement fundamental photogrammetry calculations to georectify oblique imagery onto a user-defined real world XYZ grid and merge multiple camera views, for both grayscale and color images. Additionally, this module contains functions to generate statistical image products for a given set of images and corresponding camera extrinsic and intrinsic values, as well as functions to generate pixel instruments for use in bathymetric inversion, surface current, or run-up calculations. 
 
 # Georectification and Merging Multiple Camera Views
 For rectification tasks, the user first initializes an **XYZGrid()** object. The user specifies x and y limits and resolution of the real- world grid in x and y directions. The value given for z should be the estimated water level at the time of data collection relative to the local vertical datum used in specifying extrinsic information. See [XYZGrid](https://github.com/mailemccann/coastalimagelib/wiki/XYZGrid) for more info.
@@ -29,7 +29,7 @@ Functions are grouped by usage--core rectification functions, and pixel image an
 ## Core rectification functions
 ### **`cameraSeamBlend`**
 **cameraSeamBlend(IrIndv, numcams, nc)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L230)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L230)
 
     This function takes rectifications from different cameras (but same grid)
     and merges them together into a single rectification.
@@ -66,7 +66,7 @@ Example:
 
 ### **`dlt2UV`**
 **dlt2UV(grid, cal)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L99)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L100)
 
     This function computes the distorted UV coordinates (UVd)  that
     correspond to a set of world xyz points for a given camera m matrix
@@ -88,7 +88,7 @@ Example:
 
 ### **`getPixels`**
 **getPixels(image, Ud, Vd, s)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L177)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L177)
 
     Pulls rgb or gray pixel intensities from image at specified
     pixel locations corresponding to X,Y coordinates calculated in either
@@ -110,7 +110,7 @@ Example:
 
 ### **`matchHist`**
 **matchHist(ref, image)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L135)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L136)
 
     Chris Sherwood's method of using an RBG image
 
@@ -145,7 +145,7 @@ Example:
 
 ### **`mergeRectify`**
 **mergeRectify(input_frames, cameras, grid)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L291)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L291)
 
     This function performs image rectifications at one timestamp given
     the associated extrinsics, intrinsics, and distorted images
@@ -181,7 +181,7 @@ Example:
 
 ### **`rectVideos`**
 **rectVideos(video_list, cameras, grid, numFrames, savefps = 'None')**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L368)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L368)
 
     This function performs image rectifications on video files,
     and saves a merged and rectified .avi to the user's drive.
@@ -212,7 +212,7 @@ Example:
 
 ### **`xyz2DistUV`**
 **(grid, cal)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L21)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L22)
 
     This function computes the distorted UV coordinates (UVd)  that
     correspond to a set of world xyz points for for given camera
@@ -237,7 +237,7 @@ Example:
 ## Pixel and image product functions
 ### **`imageStats`**
 **imageStats(im_mat, save_flag=0, disp_flag=0)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L560)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L561)
 
     This function generates statistical image products for a given set of
     images and corresponding extrinsics/intrinsics. The statistical image
@@ -265,7 +265,7 @@ Example:
 
 ### **`pixelStack`**
 **pixelStack(frames, grid, cameras, disp_flag=0)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L452)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L453)
 
     Function that creates pixel instruments for use in bathymetric inversion,
     surface current, run-up calculations, or other quantitative analyses.
