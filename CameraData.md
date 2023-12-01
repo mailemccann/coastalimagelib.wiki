@@ -2,7 +2,7 @@ A **CameraData()** Python object is created for each calibrated camera being uti
 
 # class definition
 
-**`CameraData(intrinsics, extrinsics, origin="None", coords="local", mType="CIRN", nc=1`** [source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L681)
+**`CameraData(intrinsics, extrinsics, origin="None", coords="local", mType="CIRN", nc=1`** [source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L682)
 
 
     Object that contains camera matrices in homogenous coordinates from camera
@@ -54,13 +54,13 @@ Example
 Methods are listed in alphabetical order.
 ### **`assignCoeffs`**
 **assingCoeffs()**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L853)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L854)
 
     Assign Coefficients to Intrinsic Matrix. Called within class __init__ method.
 
 ### **`addUV`**
 **addUV(grid)**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L868)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L869)
 
         This function precalculates the distorted UV coordinates (UVd)  that
         correspond to a set of world xyz points for the camera matrix contained
@@ -101,7 +101,7 @@ Example:
 
 ### **`getMatrices`**
 **getMatrices()**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L755)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L756)
 
     Part of initializer for mType = 'CIRN'. Called in class __init__ method
 
@@ -116,7 +116,7 @@ Example:
 
 ### **`localTransformExtrinsics`**
 **localTransformExtrinsics()**
-[source](https://github.com/mailemccann/coastalimagelib/blob/efc688a72f1dc0875878a57dc34bd90676a367c4/coastalimagelib/corefunctions.py#L816)
+[source](https://github.com/mailemccann/coastalimagelib/blob/33345ad5fd8dabfb5935430aa0880ae32601007d/src/coastalimagelib/corefunctions.py#L817)
 
     Transforms extrinsics in local coordinates to geo, or extrinsics
     in geo coordinates to local.
